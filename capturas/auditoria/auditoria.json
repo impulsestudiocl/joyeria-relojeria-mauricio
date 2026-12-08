@@ -1,0 +1,220 @@
+{
+  "base": "http://127.0.0.1:8100/",
+  "date": "2026-12-08T22:25:30.353Z",
+  "viewports": [
+    {
+      "name": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "loadMs": 329,
+      "perf": {
+        "lcp": 212,
+        "domContentLoaded": 301,
+        "kb": 811
+      },
+      "errors": [],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 1920,
+        "clientWidth": 1920,
+        "offenders": []
+      },
+      "tinyText": [],
+      "smallTargets": []
+    },
+    {
+      "name": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "loadMs": 228,
+      "perf": {
+        "lcp": 136,
+        "domContentLoaded": 211,
+        "kb": 633
+      },
+      "errors": [],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "offenders": []
+      },
+      "tinyText": [],
+      "smallTargets": []
+    },
+    {
+      "name": "768x1024",
+      "width": 768,
+      "height": 1024,
+      "touch": true,
+      "loadMs": 176,
+      "perf": {
+        "lcp": 124,
+        "domContentLoaded": 168,
+        "kb": 504
+      },
+      "errors": [],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "offenders": []
+      },
+      "tinyText": [],
+      "smallTargets": []
+    },
+    {
+      "name": "390x844",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "mobile": true,
+      "loadMs": 242,
+      "perf": {
+        "lcp": 132,
+        "domContentLoaded": 214,
+        "kb": 538
+      },
+      "errors": [],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "offenders": []
+      },
+      "tinyText": [
+        "li.is-current 0px",
+        "li. 0px"
+      ],
+      "smallTargets": []
+    },
+    {
+      "name": "360x800",
+      "width": 360,
+      "height": 800,
+      "touch": true,
+      "mobile": true,
+      "loadMs": 169,
+      "perf": {
+        "lcp": 104,
+        "domContentLoaded": 151,
+        "kb": 525
+      },
+      "errors": [],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "offenders": []
+      },
+      "tinyText": [
+        "li.is-current 0px",
+        "li. 0px"
+      ],
+      "smallTargets": []
+    }
+  ],
+  "functional": {
+    "1440x900": {
+      "reloj": {
+        "santiago": "19:26",
+        "digital": "19:26",
+        "errorMinutero": 1.98,
+        "errorHorario": 0.16,
+        "ok": true,
+        "tiempoReal": true
+      },
+      "buscador": {
+        "resultadosPila": 1,
+        "mensajeSinResultados": true,
+        "cierraConEsc": true
+      },
+      "megaMenu": true,
+      "catalogo": {
+        "relojes": 4,
+        "busquedaPlata": 3,
+        "todos": 12
+      },
+      "ficha": {
+        "abierta": true,
+        "whatsapp": "https://wa.me/56987136891?text=Hola, quería consultar por: Anillo solitario (Plata rodinada). ¿Está disponible y cuál es su precio?",
+        "relacionados": 6,
+        "zoom": true,
+        "cierra": true
+      },
+      "cotizador": {
+        "validaPaso1": true,
+        "paso5Visible": true,
+        "enlace": "https://wa.me/56987136891?text=Hola.%20Q…",
+        "mensaje": "Hola. Quiero consultar por un servicio de relojería:\n• Servicio: Cambio de pila\n• Reloj: Reloj de pulsera análogo (con agujas) (Casio)\n• Problema: Se detuvo\n• Detalle: Se detuvo hace una semana\n\n¿Me pueden indicar valor aproximado y plazo? Gracias.",
+        "noNavegoSolo": true
+      },
+      "horario": "Cerrado · abre mañana a las 9:00 (hora de Santiago, según horario publicado)",
+      "enlacesWhatsApp": true,
+      "errores": []
+    },
+    "390x844": {
+      "reloj": {
+        "santiago": "19:26",
+        "digital": "19:26",
+        "errorMinutero": 3.56,
+        "errorHorario": 0.3,
+        "ok": true,
+        "tiempoReal": true
+      },
+      "buscador": {
+        "resultadosPila": 1,
+        "mensajeSinResultados": true,
+        "cierraConEsc": true
+      },
+      "menuMovil": true,
+      "catalogo": {
+        "relojes": 4,
+        "busquedaPlata": 3,
+        "todos": 12
+      },
+      "ficha": {
+        "abierta": true,
+        "whatsapp": "https://wa.me/56987136891?text=Hola, quería consultar por: Anillo solitario (Plata rodinada). ¿Está disponible y cuál es su precio?",
+        "relacionados": 6,
+        "zoom": true,
+        "cierra": true
+      },
+      "cotizador": {
+        "validaPaso1": true,
+        "paso5Visible": true,
+        "enlace": "https://wa.me/56987136891?text=Hola.%20Q…",
+        "mensaje": "Hola. Quiero consultar por un servicio de relojería:\n• Servicio: Cambio de pila\n• Reloj: Reloj de pulsera análogo (con agujas) (Casio)\n• Problema: Se detuvo\n• Detalle: Se detuvo hace una semana\n\n¿Me pueden indicar valor aproximado y plazo? Gracias.",
+        "noNavegoSolo": true
+      },
+      "horario": "Cerrado · abre mañana a las 9:00 (hora de Santiago, según horario publicado)",
+      "enlacesWhatsApp": true,
+      "errores": []
+    }
+  },
+  "links": {
+    "anclasRotas": [],
+    "recursosLocalesRevisados": 38,
+    "recursosRotos": [],
+    "externos": [
+      "https://wa.me/56987136891?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quer%C3%ADa%20hacer%20una%20consulta.",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Anillo%20solitario%20(Plata%20rodinada).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Anillo%20con%20circones%20(Oro%2018K).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Cadena%20fina%20(Oro%2018K).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Aros%20gota%20con%20circ%C3%B3n%20(Oro%2018K).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Pulsera%20con%20dijes%20de%20huellita%20(Plata%20rodinada).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Colgante%20coraz%C3%B3n%20(Plata%20925).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Reloj%20cl%C3%A1sico%20esfera%20verde%20(Por%20confirmar).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Reloj%20de%20acero%20esfera%20blanca%20(Acero).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Reloj%20deportivo%20esfera%20negra%20(Por%20confirmar).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Reloj%20de%20dama%20(Por%20confirmar).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Reloj%20mural%20(Por%20confirmar).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20quer%C3%ADa%20consultar%20por%3A%20Correas%20de%20cuero%20(Por%20confirmar).%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1l%20es%20su%20precio%3F",
+      "https://wa.me/56987136891?text=Hola%2C%20estoy%20buscando%20una%20pieza%20que%20no%20encontr%C3%A9%20en%20la%20p%C3%A1gina.%20%C2%BFMe%20pueden%20ayudar%3F",
+      "https://wa.me/c/56987136891",
+      "https://wa.me/56987136891",
+      "https://www.google.com/maps/dir/?api=1&destination=Av.+Pedro+de+Valdivia+3403,+%C3%91u%C3%B1oa,+Chile",
+      "https://www.instagram.com/joyeriayrelojeriamauricio/"
+    ]
+  }
+}

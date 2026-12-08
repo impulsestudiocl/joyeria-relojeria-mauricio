@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Joyería &amp; Relojería Mauricio · Ñuñoa · Oro, plata, relojes y reparaciones</title>
+  <meta name="description" content="Joyería y relojería en Av. Pedro de Valdivia 3403, Ñuñoa, a pasos del Metro Ñuñoa. Oro 18K, plata 925, relojes, cambio de pila, correas y reparaciones. Consultas por WhatsApp.">
+  <meta name="theme-color" content="#0F3B2E">
+  <meta name="robots" content="noindex, nofollow"><!-- DEMO: quitar antes de publicar -->
+  <link rel="canonical" href="https://example.com/"><!-- DEMO: reemplazar por el dominio definitivo -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Joyería &amp; Relojería Mauricio">
+  <meta property="og:title" content="Joyería &amp; Relojería Mauricio · Ñuñoa">
+  <meta property="og:description" content="Oro, plata y relojes. Cambio de pila, correas y reparaciones a pasos del Metro Ñuñoa.">
+  <meta property="og:image" content="assets/images/og-mauricio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "JewelryStore",
+    "name": "Joyería & Relojería Mauricio",
+    "description": "Joyería y relojería en Ñuñoa: oro 18K, plata 925, relojes, cambio de pila, correas y reparaciones.",
+    "telephone": "+56987136891",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Pedro de Valdivia 3403",
+      "addressLocality": "Ñuñoa",
+      "addressRegion": "Región Metropolitana",
+      "addressCountry": "CL"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/joyeriayrelojeriamauricio/"]
+  }
+  </script>
+  <script defer src="js/vendor/gsap.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="data/catalogo.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="demo-bar" role="note">
+    <span>Propuesta de demostración de Impulse Studio<span class="hide-sm"> · no es el sitio oficial</span> · imágenes ilustrativas</span>
+  </div>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Joyería &amp; Relojería Mauricio, ir al inicio">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1"/>
+          <g stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+            <line x1="24" y1="4.5" x2="24" y2="8"/><line x1="43.5" y1="24" x2="40" y2="24"/><line x1="24" y1="43.5" x2="24" y2="40"/><line x1="4.5" y1="24" x2="8" y2="24"/>
+          </g>
+          <text x="24" y="30.5" text-anchor="middle" font-family="Bodoni Moda, serif" font-size="19" fill="currentColor">M</text>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Mauricio</span>
+          <span class="brand__sub">Joyería &amp; Relojería</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Inicio</a></li>
+          <li class="nav__item--mega">
+            <button class="nav__link nav__trigger" aria-expanded="false" aria-controls="mega-joyeria" data-mega="mega-joyeria" data-sections="joyeria catalogo">Joyería</button>
+          </li>
+          <li class="nav__item--mega">
+            <button class="nav__link nav__trigger" aria-expanded="false" aria-controls="mega-relojes" data-mega="mega-relojes" data-sections="relojeria">Relojes</button>
+          </li>
+          <li><a href="#reparaciones" class="nav__link">Reparaciones</a></li>
+          <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+          <li><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" data-search-open aria-label="Buscar en el sitio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <span class="icon-btn__label">Buscar</span>
+        </button>
+        <a class="btn btn--brass btn--sm header-wa" data-wa="general" href="https://wa.me/56987136891" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.3-2.3l.9-1-1-2Z" class="fill"/></svg>
+          WhatsApp
+        </a>
+        <button class="icon-btn menu-btn" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menús desplegables visuales -->
+    <div class="mega" id="mega-joyeria" hidden>
+      <div class="mega__inner">
+        <div class="mega__intro">
+          <p class="eyebrow">Joyería</p>
+          <p class="mega__lead">Oro 18K, plata 925 y plata rodinada.</p>
+          <a class="link-arrow" href="#catalogo" data-filter="joyeria">Ver toda la joyería</a>
+        </div>
+        <ul class="mega__grid" data-mega-grid="joyeria"></ul>
+      </div>
+    </div>
+    <div class="mega" id="mega-relojes" hidden>
+      <div class="mega__inner">
+        <div class="mega__intro">
+          <p class="eyebrow">Relojes</p>
+          <p class="mega__lead">Relojes de pulsera y murales. Cambio de pila y correas en el local.</p>
+          <a class="link-arrow" href="#catalogo" data-filter="relojes">Ver todos los relojes</a>
+        </div>
+        <ul class="mega__grid" data-mega-grid="relojes"></ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu__head">
+      <span class="eyebrow">Menú</span>
+      <button class="icon-btn" data-menu-close aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <nav aria-label="Menú móvil">
+      <ul class="mobile-menu__list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo" data-filter="joyeria">Joyería</a></li>
+        <li><a href="#catalogo" data-filter="relojes">Relojes</a></li>
+        <li><a href="#reparaciones">Reparaciones</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <ul class="mobile-menu__cats" data-mobile-cats></ul>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--brass btn--block" data-wa="general" href="https://wa.me/56987136891" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a class="btn btn--line btn--block" href="tel:+56987136891">Llamar +56 9 8713 6891</a>
+      <p class="mobile-menu__addr">Av. Pedro de Valdivia 3403, Ñuñoa · Metro Ñuñoa</p>
+    </div>
+  </div>
+
+  <main id="contenido">
+    <!-- PORTADA -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__texture" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--light" data-reveal>Ñuñoa · Santiago</p>
+          <h1 id="hero-title" class="hero__title" data-split>El valor de cada instante.</h1>
+          <p class="hero__lead" data-reveal>Joyería y relojería en Ñuñoa. Descubre piezas especiales y encuentra el cuidado que tus relojes necesitan.</p>
+          <div class="hero__ctas" data-reveal>
+            <a class="btn btn--brass" href="#catalogo">Explorar colección</a>
+            <a class="btn btn--line-light" href="#reparaciones">Consultar una reparación</a>
+          </div>
+        </div>
+
+        <figure class="hero__clock" aria-labelledby="clock-caption">
+          <div class="clock" data-clock role="img" aria-label="Reloj que muestra la hora de Santiago de Chile">
+            <svg class="clock__svg" viewBox="0 0 600 600" aria-hidden="true">
+              <defs>
+                <radialGradient id="g-dial" cx="42%" cy="36%" r="72%">
+                  <stop offset="0" stop-color="#1d5a47"/>
+                  <stop offset=".55" stop-color="#0F3B2E"/>
+                  <stop offset="1" stop-color="#06201a"/>
+                </radialGradient>
+                <linearGradient id="g-brass" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f3dfaa"/>
+                  <stop offset=".22" stop-color="#c9a259"/>
+                  <stop offset=".48" stop-color="#7d5b25"/>
+                  <stop offset=".7" stop-color="#d8b770"/>
+                  <stop offset="1" stop-color="#6e5020"/>
+                </linearGradient>
+                <linearGradient id="g-brass-2" x1="1" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#5f441b"/>
+                  <stop offset=".35" stop-color="#e9cf8e"/>
+                  <stop offset=".6" stop-color="#a27c3a"/>
+                  <stop offset="1" stop-color="#f0dba4"/>
+                </linearGradient>
+                <linearGradient id="g-hand-a" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#f6e3b0"/><stop offset=".5" stop-color="#e2c27c"/><stop offset=".5" stop-color="#8e6a2c"/><stop offset="1" stop-color="#b8934a"/>
+                </linearGradient>
+                <radialGradient id="g-glass" cx="30%" cy="18%" r="70%">
+                  <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
+                  <stop offset=".45" stop-color="#fff" stop-opacity=".04"/>
+                  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="g-vignette" cx="50%" cy="50%" r="50%">
+                  <stop offset=".8" stop-color="#000" stop-opacity="0"/>
+                  <stop offset="1" stop-color="#000" stop-opacity=".55"/>
+                </radialGradient>
+                <filter id="f-shadow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="3.2"/>
+                </filter>
+                <filter id="f-case" x="-10%" y="-10%" width="120%" height="120%">
+                  <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity=".45"/>
+                </filter>
+                <clipPath id="c-dial"><circle cx="300" cy="300" r="236"/></clipPath>
+              </defs>
+
+              <!-- Caja -->
+              <g filter="url(#f-case)">
+                <circle cx="300" cy="300" r="282" fill="url(#g-brass)"/>
+              </g>
+              <circle cx="300" cy="300" r="276" fill="url(#g-brass-2)"/>
+              <circle cx="300" cy="300" r="262" fill="url(#g-brass)"/>
+              <circle cx="300" cy="300" r="252" fill="#0b2a21"/>
+              <circle cx="300" cy="300" r="246" fill="url(#g-brass-2)" opacity=".9"/>
+              <!-- Esfera -->
+              <circle cx="300" cy="300" r="236" fill="url(#g-dial)"/>
+              <g clip-path="url(#c-dial)">
+                <g class="clock__sunburst" data-sunburst></g>
+                <circle cx="300" cy="300" r="236" fill="url(#g-vignette)"/>
+              </g>
+              <!-- Pista de minutos e índices (generados por JS; respaldo estático abajo) -->
+              <g data-ticks></g>
+              <g data-indices></g>
+              <circle cx="300" cy="300" r="214" fill="none" stroke="#B8934A" stroke-opacity=".35" stroke-width=".8"/>
+              <circle cx="300" cy="300" r="196" fill="none" stroke="#B8934A" stroke-opacity=".18" stroke-width=".8"/>
+              <!-- Inscripciones -->
+              <text x="300" y="190" text-anchor="middle" class="clock__brand">MAURICIO</text>
+              <text x="300" y="210" text-anchor="middle" class="clock__sub">JOYERÍA · RELOJERÍA</text>
+              <text x="300" y="418" text-anchor="middle" class="clock__sub">ÑUÑOA · SANTIAGO</text>
+
+              <!-- Sombras de agujas -->
+              <g class="clock__shadows" filter="url(#f-shadow)" opacity=".5" transform="translate(5 9)">
+                <path data-hand-shadow="h" d="M300 300 L292 296 L300 160 L308 296 Z" fill="#000" transform="rotate(-60 300 300)"/>
+                <path data-hand-shadow="m" d="M300 300 L294 296 L300 104 L306 296 Z" fill="#000" transform="rotate(60 300 300)"/>
+                <path data-hand-shadow="s" d="M298.8 352 L301.2 352 L300.6 92 L299.4 92 Z" fill="#000" transform="rotate(200 300 300)"/>
+              </g>
+              <!-- Agujas (dauphine bicolor) -->
+              <g data-hand="h" transform="rotate(-60 300 300)">
+                <path d="M300 318 L291 300 L300 160 L309 300 Z" fill="url(#g-hand-a)"/>
+                <path d="M300 160 L300 318" stroke="#5a3f14" stroke-width=".6" opacity=".6"/>
+              </g>
+              <g data-hand="m" transform="rotate(60 300 300)">
+                <path d="M300 322 L293 300 L300 100 L307 300 Z" fill="url(#g-hand-a)"/>
+                <path d="M300 100 L300 322" stroke="#5a3f14" stroke-width=".6" opacity=".6"/>
+              </g>
+              <g data-hand="s" transform="rotate(200 300 300)">
+                <rect x="299.1" y="88" width="1.8" height="268" fill="#d9b46a"/>
+                <circle cx="300" cy="346" r="5.5" fill="#d9b46a"/>
+              </g>
+              <circle cx="300" cy="300" r="9" fill="url(#g-brass)"/>
+              <circle cx="300" cy="300" r="3" fill="#3a2a10"/>
+              <!-- Cristal -->
+              <g class="clock__glass" data-glass>
+                <circle cx="300" cy="300" r="236" fill="url(#g-glass)"/>
+                <path d="M118 210 A 200 200 0 0 1 300 92" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+              <circle cx="300" cy="300" r="236.5" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="3"/>
+            </svg>
+            <span class="clock__crown" aria-hidden="true"></span>
+          </div>
+          <figcaption id="clock-caption" class="clock__caption">
+            <span class="clock__city">Santiago de Chile</span>
+            <time class="clock__digital" data-digital aria-live="off">--:--</time>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="hero__bar">
+        <a class="hero__bar-item" href="#contacto">
+          <span class="hero__bar-label">Visítanos</span>
+          <span>Av. Pedro de Valdivia 3403 · Metro Ñuñoa</span>
+        </a>
+        <div class="hero__bar-item" data-open-status>
+          <span class="hero__bar-label">Horario publicado</span>
+          <span data-open-text>Lunes a viernes 9:00–19:00 · Sábado 10:00–14:00</span>
+        </div>
+        <a class="hero__bar-item" data-wa="general" href="https://wa.me/56987136891" target="_blank" rel="noopener">
+          <span class="hero__bar-label">WhatsApp</span>
+          <span>+56 9 8713 6891</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- LO QUE HAY EN EL LOCAL (verificado en publicaciones) -->
+    <section class="ledger" aria-label="Lo que encontrarás en el local">
+      <ul class="ledger__list">
+        <li>Oro 18K</li><li>Plata 925</li><li>Plata rodinada con circones</li><li>Relojes Casio, Q&amp;Q y C&amp;O</li><li>Relojes murales</li><li>Cambio de pila</li><li>Cambio y ajuste de correas</li><li>Mantención y reparación</li>
+      </ul>
+    </section>
+
+    <!-- COLECCIONES -->
+    <section class="collections section" id="joyeria" aria-labelledby="col-title">
+      <div class="section__head">
+        <p class="eyebrow">Colecciones</p>
+        <h2 id="col-title" class="h2" data-split>Piezas para regalar,<br><em>celebrar</em> o quedarse.</h2>
+        <p class="section__lead" data-reveal>Las categorías que el local muestra en sus publicaciones. Elige una y te llevamos a las piezas.</p>
+      </div>
+      <ul class="collections__grid" data-collections></ul>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="catalog section" id="catalogo" aria-labelledby="cat-title">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">Catálogo</p>
+          <h2 id="cat-title" class="h2" data-split>Encuentra tu pieza.</h2>
+        </div>
+        <p class="catalog__note" data-reveal><span class="tag tag--demo">Demostración</span> Las piezas e imágenes son ilustrativas. Precios y disponibilidad se consultan directamente con el local.</p>
+      </div>
+
+      <div class="catalog__tools" id="relojes">
+        <div class="field field--search">
+          <label for="cat-search" class="sr-only">Buscar en el catálogo</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <input id="cat-search" type="search" placeholder="Buscar: anillo, cadena, reloj, plata…" autocomplete="off" data-cat-search>
+        </div>
+        <div class="chips" role="group" aria-label="Filtrar por categoría" data-cat-chips></div>
+        <div class="field field--select">
+          <label for="cat-material">Material</label>
+          <select id="cat-material" data-cat-material><option value="">Todos</option></select>
+        </div>
+      </div>
+      <p class="catalog__count" aria-live="polite" data-cat-count></p>
+      <ul class="catalog__grid" data-cat-grid></ul>
+      <div class="catalog__empty" data-cat-empty hidden>
+        <p>No encontramos piezas con esa búsqueda en esta demostración.</p>
+        <a class="btn btn--line" data-wa="busqueda" href="https://wa.me/56987136891" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+      </div>
+      <div class="catalog__wa">
+        <p>¿Buscas algo que no ves aquí? El local mantiene un catálogo en WhatsApp.</p>
+        <a class="link-arrow" href="https://wa.me/c/56987136891" target="_blank" rel="noopener">Abrir catálogo de WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- EDITORIAL RELOJERÍA -->
+    <section class="atelier" id="relojeria" aria-labelledby="atelier-title">
+      <div class="atelier__intro">
+        <p class="eyebrow eyebrow--light">Relojería</p>
+        <h2 id="atelier-title" class="h2 h2--light" data-split>Cada segundo<br>merece <em>cuidado</em>.</h2>
+        <p class="atelier__lead" data-reveal>Un reloj acompaña años. En el local hacen cambio de pila, cambio y ajuste de correas, y mantención y reparación de relojes.</p>
+      </div>
+      <div class="atelier__track" data-atelier>
+        <article class="atelier__panel">
+          <figure class="atelier__fig">
+            <img src="assets/images/editorial/dial-macro-900.webp" srcset="assets/images/editorial/dial-macro-900.webp 900w, assets/images/editorial/dial-macro-1600.webp 1600w" sizes="(min-width: 900px) 52vw, 92vw" width="1600" height="1067" alt="Detalle ilustrativo de una esfera verde con agujas de latón" loading="lazy" decoding="async">
+            <figcaption>Imagen ilustrativa</figcaption>
+          </figure>
+          <div class="atelier__text">
+            <span class="atelier__num">01</span>
+            <h3>Cambio de pila</h3>
+            <p>Si tu reloj se detuvo o atrasa, puede ser la pila. Tráelo al local y te dicen cuánto toma.</p>
+            <p class="atelier__tip"><strong>Consejo:</strong> no dejes una pila agotada dentro del reloj por mucho tiempo.</p>
+          </div>
+        </article>
+        <article class="atelier__panel">
+          <figure class="atelier__fig">
+            <img src="assets/images/productos/straps-b-800.webp" srcset="assets/images/productos/straps-b-480.webp 480w, assets/images/productos/straps-b-800.webp 800w" sizes="(min-width: 900px) 40vw, 92vw" width="800" height="1000" alt="Correas de cuero ilustrativas en cuatro colores" loading="lazy" decoding="async">
+            <figcaption>Imagen ilustrativa</figcaption>
+          </figure>
+          <div class="atelier__text">
+            <span class="atelier__num">02</span>
+            <h3>Cambio y ajuste de correas</h3>
+            <p>Una correa nueva cambia por completo un reloj. También ajustan el largo para que quede cómodo.</p>
+            <p class="atelier__tip"><strong>Consejo:</strong> lleva el reloj; así se elige el ancho correcto.</p>
+          </div>
+        </article>
+        <article class="atelier__panel">
+          <figure class="atelier__fig">
+            <img src="assets/images/editorial/movement-900.webp" srcset="assets/images/editorial/movement-900.webp 900w, assets/images/editorial/movement-1600.webp 1600w" sizes="(min-width: 900px) 52vw, 92vw" width="1600" height="1067" alt="Ilustración macro de engranajes de latón y rubíes de un mecanismo" loading="lazy" decoding="async">
+            <figcaption>Imagen ilustrativa</figcaption>
+          </figure>
+          <div class="atelier__text">
+            <span class="atelier__num">03</span>
+            <h3>Mantención y reparación</h3>
+            <p>Para que vuelva a funcionar y a lucir bien. Consulta el caso por WhatsApp antes de ir.</p>
+            <p class="atelier__tip"><strong>Consejo:</strong> si se empaña por dentro, evita usarlo con agua hasta revisarlo.</p>
+          </div>
+        </article>
+        <article class="atelier__panel atelier__panel--cta">
+          <figure class="atelier__fig">
+            <img src="assets/images/editorial/tools-900.webp" srcset="assets/images/editorial/tools-900.webp 900w, assets/images/editorial/tools-1600.webp 1600w" sizes="(min-width: 900px) 52vw, 92vw" width="1600" height="1067" alt="Ilustración de destornilladores y pinzas de relojería sobre un paño verde" loading="lazy" decoding="async">
+            <figcaption>Imagen ilustrativa</figcaption>
+          </figure>
+          <div class="atelier__text">
+            <span class="atelier__num">04</span>
+            <h3>¿Tu reloj necesita atención?</h3>
+            <p>Arma tu consulta en cuatro pasos y envíala por WhatsApp cuando quieras.</p>
+            <a class="btn btn--brass" href="#reparaciones">Consultar una reparación</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- COTIZADOR DE REPARACIONES -->
+    <section class="repair section" id="reparaciones" aria-labelledby="repair-title">
+      <div class="repair__layout">
+        <div class="repair__aside">
+          <p class="eyebrow">Reparaciones</p>
+          <h2 id="repair-title" class="h2" data-split>Consulta tu reparación en cuatro pasos.</h2>
+          <p class="section__lead" data-reveal>Sin formularios largos ni datos personales. Al final se abre WhatsApp con el mensaje listo y tú decides si lo envías.</p>
+          <ol class="repair__progress" data-q-progress aria-label="Pasos de la consulta">
+            <li data-step-dot="1"><span>1</span> Servicio</li>
+            <li data-step-dot="2"><span>2</span> Reloj</li>
+            <li data-step-dot="3"><span>3</span> Problema</li>
+            <li data-step-dot="4"><span>4</span> Revisión</li>
+            <li data-step-dot="5"><span>5</span> WhatsApp</li>
+          </ol>
+        </div>
+
+        <form class="quote" data-quote novalidate aria-labelledby="repair-title">
+          <!-- Paso 1 -->
+          <fieldset class="quote__step" data-step="1">
+            <legend class="quote__legend"><span class="quote__n">Paso 1 de 5</span>¿Qué necesitas?</legend>
+            <div class="options options--4">
+              <label class="option"><input type="radio" name="servicio" value="Cambio de pila" required>
+                <span class="option__box"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="10" width="20" height="30" rx="2"/><path d="M20 6h8M24 18v8M20 22h8"/></svg><span class="option__title">Cambio de pila</span><span class="option__hint">El reloj se detuvo o atrasa</span></span></label>
+              <label class="option"><input type="radio" name="servicio" value="Cambio de correa">
+                <span class="option__box"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 4h14v12H17zM17 32h14v12H17z"/><circle cx="24" cy="24" r="9"/><path d="M24 19v5l3 2"/></svg><span class="option__title">Cambio de correa</span><span class="option__hint">Correa rota, gastada o nueva</span></span></label>
+              <label class="option"><input type="radio" name="servicio" value="Reparación de reloj">
+                <span class="option__box"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="24" r="10"/><path d="M20 18v6l4 2M31 15l9-9M36 6l4 4M31 15l3 3"/></svg><span class="option__title">Reparación</span><span class="option__hint">Mantención o falla</span></span></label>
+              <label class="option"><input type="radio" name="servicio" value="Otro servicio">
+                <span class="option__box"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><path d="M19 19a5 5 0 1 1 6 5c-1 .4-1 1.4-1 2.5M24 32v.5"/></svg><span class="option__title">Otro servicio</span><span class="option__hint">Cuéntanos qué necesitas</span></span></label>
+            </div>
+            <p class="quote__error" data-error="1" role="alert" hidden>Elige una opción para continuar.</p>
+          </fieldset>
+
+          <!-- Paso 2 -->
+          <fieldset class="quote__step" data-step="2" hidden>
+            <legend class="quote__legend"><span class="quote__n">Paso 2 de 5</span>¿Qué reloj es?</legend>
+            <div class="options options--4 options--compact">
+              <label class="option"><input type="radio" name="tipo" value="Reloj de pulsera análogo (con agujas)" required><span class="option__box"><span class="option__title">De pulsera, con agujas</span></span></label>
+              <label class="option"><input type="radio" name="tipo" value="Reloj de pulsera digital"><span class="option__box"><span class="option__title">De pulsera, digital</span></span></label>
+              <label class="option"><input type="radio" name="tipo" value="Reloj mural"><span class="option__box"><span class="option__title">Reloj mural</span></span></label>
+              <label class="option"><input type="radio" name="tipo" value="Otro tipo de reloj"><span class="option__box"><span class="option__title">Otro / no sé</span></span></label>
+            </div>
+            <div class="field">
+              <label for="q-marca">Marca <span class="optional">(opcional)</span></label>
+              <input id="q-marca" name="marca" type="text" list="marcas" placeholder="Ej.: Casio" autocomplete="off" maxlength="40">
+              <datalist id="marcas"><option value="Casio"><option value="Q&amp;Q"><option value="C&amp;O"><option value="No sé la marca"></datalist>
+            </div>
+            <p class="quote__error" data-error="2" role="alert" hidden>Elige el tipo de reloj para continuar.</p>
+          </fieldset>
+
+          <!-- Paso 3 -->
+          <fieldset class="quote__step" data-step="3" hidden>
+            <legend class="quote__legend"><span class="quote__n">Paso 3 de 5</span>¿Qué le pasa?</legend>
+            <p class="quote__help">Toca lo que corresponda o escríbelo con tus palabras.</p>
+            <div class="chips chips--lg" role="group" aria-label="Problemas frecuentes" data-symptoms></div>
+            <div class="field">
+              <label for="q-detalle">Detalle <span class="optional">(opcional)</span></label>
+              <textarea id="q-detalle" name="detalle" rows="3" maxlength="400" placeholder="Ej.: se detuvo hace una semana"></textarea>
+              <span class="field__count" data-count>0 / 400</span>
+            </div>
+            <p class="quote__error" data-error="3" role="alert" hidden>Marca un problema o escribe un detalle breve.</p>
+          </fieldset>
+
+          <!-- Paso 4 -->
+          <fieldset class="quote__step" data-step="4" hidden>
+            <legend class="quote__legend"><span class="quote__n">Paso 4 de 5</span>Revisa tu consulta</legend>
+            <dl class="summary" data-summary></dl>
+            <div class="field">
+              <label for="q-nombre">Tu nombre <span class="optional">(opcional, solo para el saludo)</span></label>
+              <input id="q-nombre" name="nombre" type="text" autocomplete="given-name" maxlength="40">
+            </div>
+            <div class="preview">
+              <p class="preview__label">Mensaje que se preparará:</p>
+              <pre class="preview__msg" data-preview></pre>
+            </div>
+          </fieldset>
+
+          <!-- Paso 5 -->
+          <div class="quote__step quote__step--done" data-step="5" hidden tabindex="-1">
+            <p class="quote__n">Paso 5 de 5</p>
+            <h3 class="quote__legend">Tu mensaje está listo.</h3>
+            <p>Al tocar el botón se abrirá WhatsApp con el texto escrito. <strong>Nada se envía hasta que tú lo confirmes.</strong></p>
+            <a class="btn btn--brass btn--xl" data-q-wa href="https://wa.me/56987136891" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/></svg>
+              Abrir WhatsApp
+            </a>
+            <div class="quote__alt">
+              <button type="button" class="btn btn--ghost" data-q-copy>Copiar mensaje</button>
+              <a class="btn btn--ghost" href="tel:+56987136891">Prefiero llamar</a>
+              <button type="button" class="btn btn--ghost" data-q-restart>Empezar de nuevo</button>
+            </div>
+            <p class="quote__privacy">No guardamos tus respuestas. El mensaje solo existe en tu teléfono o computador.</p>
+          </div>
+
+          <div class="quote__nav" data-q-nav>
+            <button type="button" class="btn btn--ghost" data-q-back hidden>Volver</button>
+            <button type="button" class="btn btn--ink" data-q-next>Continuar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about section" id="nosotros" aria-labelledby="about-title">
+      <div class="about__grid">
+        <figure class="about__fig" data-parallax>
+          <div class="about__media"><img src="assets/images/productos/watch-classic-b-800.webp" srcset="assets/images/productos/watch-classic-b-480.webp 480w, assets/images/productos/watch-classic-b-800.webp 800w" sizes="(min-width: 900px) 34vw, 80vw" width="800" height="1000" alt="Reloj ilustrativo de esfera verde sobre fondo esmalte" loading="lazy" decoding="async"></div>
+          <figcaption>Imagen ilustrativa · reemplazar por foto del local</figcaption>
+        </figure>
+        <div class="about__copy">
+          <p class="eyebrow">Nosotros</p>
+          <h2 id="about-title" class="h2" data-split>Calidad, confianza y tradición en cada detalle.</h2>
+          <p class="about__lead" data-reveal>Así se presenta Joyería &amp; Relojería Mauricio en sus publicaciones. Una joyería y relojería a pasos del Metro Ñuñoa, sobre Av. Pedro de Valdivia, donde se puede ver cada pieza en persona y resolver el cuidado del reloj en el mismo lugar.</p>
+          <div class="about__pending" data-reveal>
+            <span class="tag tag--pending">Por confirmar</span>
+            <p>Espacio para la historia del local: desde cuándo atiende, quién está detrás del mostrador y qué lo hace distinto. Se completa con el propietario.</p>
+          </div>
+          <blockquote class="about__quote" data-reveal>
+            <p>«Nuestra meta es tu satisfacción.»</p>
+            <cite>Joyería &amp; Relojería Mauricio, en Instagram</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="visit section" id="contacto" aria-labelledby="visit-title">
+      <div class="visit__grid">
+        <div class="visit__info">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="visit-title" class="h2" data-split>Te esperamos en Ñuñoa.</h2>
+          <address class="visit__address">
+            <span class="visit__street">Av. Pedro de Valdivia 3403</span>
+            <span>Ñuñoa, Santiago</span>
+            <span class="visit__metro"><span class="metro-dot" aria-hidden="true">M</span> A pasos del Metro Ñuñoa (Líneas 3 y 6)</span>
+          </address>
+
+          <div class="hours">
+            <h3 class="hours__title">Horario <span class="tag tag--pending">Publicado sept. 2026 · confirmar</span></h3>
+            <table class="hours__table" data-hours>
+              <tbody>
+                <tr data-day="1-5"><th scope="row">Lunes a viernes</th><td>9:00 – 19:00</td></tr>
+                <tr data-day="6"><th scope="row">Sábado</th><td>10:00 – 14:00</td></tr>
+                <tr data-day="0"><th scope="row">Domingo</th><td>Cerrado <span class="optional">(no publicado)</span></td></tr>
+              </tbody>
+            </table>
+            <p class="hours__now" data-open-now aria-live="polite"></p>
+          </div>
+
+          <div class="visit__actions">
+            <a class="btn btn--brass btn--lg" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Pedro+de+Valdivia+3403,+%C3%91u%C3%B1oa,+Chile" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn--line btn--lg" data-wa="general" href="https://wa.me/56987136891" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn--line btn--lg" href="tel:+56987136891">Llamar</a>
+          </div>
+          <ul class="visit__links">
+            <li><a class="link-arrow" href="https://www.instagram.com/joyeriayrelojeriamauricio/" target="_blank" rel="noopener">Instagram @joyeriayrelojeriamauricio</a></li>
+            <li><a class="link-arrow" href="https://wa.me/c/56987136891" target="_blank" rel="noopener">Catálogo de WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div class="map" data-map>
+          <div class="map__static" aria-hidden="true">
+            <svg viewBox="0 0 640 560" class="map__svg">
+              <rect width="640" height="560" fill="#e4e7e1"/>
+              <g stroke="#f7f8f5" stroke-width="10" fill="none">
+                <path d="M-10 120 L650 150"/><path d="M-10 410 L650 430"/><path d="M110 -10 L90 570"/><path d="M520 -10 L540 570"/><path d="M-10 520 L650 500"/>
+              </g>
+              <g stroke="#ffffff" stroke-width="22" fill="none" stroke-linecap="round">
+                <path d="M330 -20 L300 580"/>
+                <path d="M-20 280 L660 300"/>
+              </g>
+              <text x="342" y="80" class="map__street" transform="rotate(93 342 80)">AV. PEDRO DE VALDIVIA</text>
+              <text x="24" y="270" class="map__street">AV. IRARRÁZAVAL</text>
+              <g transform="translate(318 292)">
+                <circle r="16" fill="#0F3B2E"/><text y="5" text-anchor="middle" class="map__metro">M</text>
+              </g>
+              <text x="342" y="330" class="map__label">Metro Ñuñoa</text>
+              <g transform="translate(300 262)" class="map__pin">
+                <circle r="30" fill="#B8934A" opacity=".18"/>
+                <path d="M0 0c-12-16-18-24-18-32a18 18 0 1 1 36 0c0 8-6 16-18 32Z" fill="#151916"/>
+                <circle cy="-32" r="7" fill="#B8934A"/>
+              </g>
+              <text x="196" y="214" class="map__label map__label--strong">Mauricio</text>
+            </svg>
+            <p class="map__note">Esquema referencial, no a escala.</p>
+          </div>
+          <button class="btn btn--ink map__load" type="button" data-map-load>Ver mapa interactivo</button>
+          <p class="map__privacy">El mapa interactivo se carga desde Google Maps solo si lo pides.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__name">Mauricio</p>
+        <p class="footer__sub">Joyería &amp; Relojería · Ñuñoa</p>
+        <p class="footer__line">Tu tiempo, tu estilo, nuestra pasión.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Pie de página">
+        <a href="#catalogo">Catálogo</a><a href="#reparaciones">Reparaciones</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer__contact">
+        <a href="https://wa.me/56987136891" data-wa="general" target="_blank" rel="noopener">WhatsApp +56 9 8713 6891</a>
+        <a href="https://www.instagram.com/joyeriayrelojeriamauricio/" target="_blank" rel="noopener">Instagram</a>
+        <span>Av. Pedro de Valdivia 3403, Ñuñoa</span>
+      </div>
+    </div>
+    <p class="footer__legal">Propuesta de demostración preparada por Impulse Studio para Joyería &amp; Relojería Mauricio. Las imágenes de productos y relojería son renders ilustrativos, no piezas del local. Marcas mencionadas pertenecen a sus dueños.</p>
+  </footer>
+
+  <!-- Barra de acciones móvil -->
+  <nav class="dock" aria-label="Acciones rápidas">
+    <a href="https://wa.me/56987136891" data-wa="general" target="_blank" rel="noopener" class="dock__item dock__item--wa">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/></svg>WhatsApp</a>
+    <a href="tel:+56987136891" class="dock__item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Llamar</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Pedro+de+Valdivia+3403,+%C3%91u%C3%B1oa,+Chile" target="_blank" rel="noopener" class="dock__item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Cómo llegar</a>
+  </nav>
+
+  <!-- Buscador instantáneo -->
+  <div class="search" data-search hidden role="dialog" aria-modal="true" aria-labelledby="search-label">
+    <div class="search__panel">
+      <div class="search__bar">
+        <label id="search-label" for="search-input" class="sr-only">Buscar en el sitio</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input id="search-input" type="search" placeholder="¿Qué buscas? Ej.: pila, anillo, correa" autocomplete="off" data-search-input aria-controls="search-results">
+        <button class="icon-btn" data-search-close aria-label="Cerrar buscador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="search__suggest" data-search-suggest>
+        <span>Sugerencias:</span>
+        <button type="button" data-q="pila">Cambio de pila</button><button type="button" data-q="anillo">Anillos</button><button type="button" data-q="plata">Plata</button><button type="button" data-q="horario">Horario</button>
+      </div>
+      <ul id="search-results" class="search__results" data-search-results role="listbox" aria-label="Resultados"></ul>
+    </div>
+  </div>
+
+  <!-- Ficha de producto -->
+  <dialog class="product" data-product aria-labelledby="product-title">
+    <div class="product__inner">
+      <button class="icon-btn product__close" data-product-close aria-label="Cerrar ficha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="product__gallery">
+        <div class="product__stage" data-zoom>
+          <img data-product-img alt="" width="800" height="1000">
+          <span class="tag tag--demo product__demo">Imagen ilustrativa</span>
+        </div>
+        <div class="product__thumbs" data-product-thumbs role="group" aria-label="Fotografías"></div>
+        <p class="product__zoomhint">Pasa el cursor o toca la imagen para ampliar.</p>
+      </div>
+      <div class="product__info">
+        <p class="eyebrow" data-product-cat></p>
+        <h2 id="product-title" class="product__title" data-product-title></h2>
+        <p class="product__price">Consultar precio</p>
+        <p class="product__desc" data-product-desc></p>
+        <ul class="product__details" data-product-details></ul>
+        <div class="product__actions">
+          <a class="btn btn--brass btn--lg btn--block" data-product-wa href="#" target="_blank" rel="noopener">Consultar disponibilidad por WhatsApp</a>
+          <a class="btn btn--line btn--block" href="#contacto" data-product-visit>Verla en el local</a>
+        </div>
+        <p class="product__note">Pieza de demostración. Al publicar se reemplaza por fotos y datos reales del local.</p>
+        <div class="product__related">
+          <h3 class="product__related-title">También te puede gustar</h3>
+          <ul class="rail" data-product-related></ul>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">Esta página funciona mejor con JavaScript activado. Puedes escribirnos por WhatsApp al +56 9 8713 6891.</p></noscript>
+</body>
+</html>

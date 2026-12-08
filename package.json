@@ -1,0 +1,17 @@
+{
+  "name": "joyeria-relojeria-mauricio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Propuesta de modernización digital para Joyería & Relojería Mauricio, desarrollada por Impulse Studio.",
+  "type": "module",
+  "scripts": {
+    "serve": "npx http-server -p 8100 -c-1 .",
+    "audit": "node tools/audit.mjs http://127.0.0.1:8100/ capturas",
+    "studio": "npx http-server -p 8099 -c-1 ."
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0",
+    "three": "^0.187.0"
+  },
+  "license": "UNLICENSED"
+}
