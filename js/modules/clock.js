@@ -65,6 +65,9 @@ export function initClock(root) {
   };
   const digital = root.querySelector('[data-digital]');
   const glass = svg.querySelector('[data-glass]');
+  const orbit = root.querySelector('[data-orbit]');
+  // El satélite de la órbita marca los segundos, como un segundero exterior
+  const setOrbit = (deg) => orbit?.setAttribute('transform', `rotate(${deg.toFixed(2)} 340 340)`);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const set = (k, deg) => {
@@ -95,12 +98,12 @@ export function initClock(root) {
 
   const loop = () => {
     const a = anglesNow(true);
-    set('h', a.h); set('m', a.m); set('s', a.s); label(a.n);
+    set('h', a.h); set('m', a.m); set('s', a.s); setOrbit(a.s); label(a.n);
     if (running && visible) raf = requestAnimationFrame(loop);
   };
   const tickReduced = () => {
     const a = anglesNow(false);
-    set('h', a.h); set('m', a.m); set('s', a.s); label(a.n);
+    set('h', a.h); set('m', a.m); set('s', a.s); setOrbit(a.s); label(a.n);
   };
 
   if (reduce) {
@@ -113,7 +116,7 @@ export function initClock(root) {
       const a = anglesNow(true);
       // Siempre avanzar en sentido horario
       const fwd = (from, to, extra = 0) => { let d = ((to - from) % 360 + 360) % 360; return from + (d + extra) * e; };
-      set('h', fwd(start.h, a.h)); set('m', fwd(start.m, a.m, 360)); set('s', fwd(start.s, a.s, 360));
+      set('h', fwd(start.h, a.h)); set('m', fwd(start.m, a.m, 360)); set('s', fwd(start.s, a.s, 360)); setOrbit(fwd(0, a.s, 360));
       label(a.n);
       if (p < 1) raf = requestAnimationFrame(intro); else { wrap.classList.add('is-live'); loop(); }
     };

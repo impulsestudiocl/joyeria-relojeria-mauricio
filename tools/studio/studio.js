@@ -50,7 +50,7 @@ function studioEnv(dark = false) {
   const pm = new THREE.PMREMGenerator(renderer);
   return pm.fromScene(env, 0.015).texture;
 }
-scene.environment = studioEnv(['enamel','ink'].includes(P.get('bg')));
+scene.environment = studioEnv(P.get('env') ? P.get('env') === 'dark' : ['enamel', 'ink'].includes(P.get('bg')));
 
 // ---------- Fondo ----------
 const BG = {

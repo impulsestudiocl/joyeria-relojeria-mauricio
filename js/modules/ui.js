@@ -133,3 +133,10 @@ export function initMap() {
     f.focus();
   }, { once: true });
 }
+
+export function initMarquee() {
+  const list = document.querySelector('[data-marquee]');
+  if (!list || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // Duplicar el contenido para un desplazamiento continuo sin saltos
+  [...list.children].forEach((li) => { const c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); list.appendChild(c); });
+}

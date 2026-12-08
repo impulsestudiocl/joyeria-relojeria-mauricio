@@ -38,6 +38,7 @@ const quoteFlow = async (p, to) => {
 await session('escritorio-1440', { width: 1440, height: 900 }, [
   ['portada', async () => {}],
   ['colecciones', (p, to) => to('#joyeria')],
+  ['regalos', (p, to) => to('.gifts', 60)],
   ['catalogo', (p, to) => to('#catalogo', 40)],
   ['ficha', async (p) => { await p.locator('.p-card__btn').nth(6).click(); await p.waitForTimeout(900); }],
   ['relojeria', async (p, to) => { await p.keyboard.press('Escape'); await to('#relojeria', 700); }],
@@ -52,7 +53,8 @@ await session('tablet-768', { width: 768, height: 1024 }, [['portada', async () 
 await session('movil-390', { width: 390, height: 844 }, [
   ['portada', async () => {}],
   ['menu', async (p) => { await p.click('[data-menu-open]'); await p.waitForTimeout(1200); }],
-  ['colecciones', async (p, to) => { await p.click('[data-menu-close]'); await to('#joyeria', 380); }],
+  ['colecciones', async (p, to) => { await p.click('[data-menu-close]'); await to('#joyeria', 0); }],
+  ['regalos', (p, to) => to('.gifts__copy', -20)],
   ['catalogo', (p, to) => to('.catalog__grid', -60)],
   ['ficha', async (p) => { await p.locator('.p-card__btn').nth(4).click(); await p.waitForTimeout(900); }],
   ['cotizador', async (p, to) => { await p.keyboard.press('Escape'); await quoteFlow(p, to); }],

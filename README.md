@@ -10,10 +10,12 @@ Propuesta de modernización digital para **Joyería & Relojería Mauricio** (Av.
 
 | Sección | Qué hace |
 |---|---|
-| Portada | Reloj vectorial en esmalte y latón. Al cargar, las agujas viajan hasta la hora real de Santiago (`Intl.DateTimeFormat` con `America/Santiago`, cambia solo con el horario de verano) y luego siguen en tiempo real. Inclinación y reflejo del cristal según el cursor. |
+| Portada | Reloj vectorial en esmalte y latón. Al cargar, las agujas viajan hasta la hora real de Santiago (`Intl.DateTimeFormat` con `America/Santiago`, cambia solo con el horario de verano) y luego siguen en tiempo real. Una órbita exterior marca los segundos y un destello recorre el bisel cada pocos segundos. Inclinación y reflejo del cristal según el cursor. |
 | Encabezado | Integrado con la portada y sólido al desplazarse. Menús desplegables con fotos de categorías, buscador instantáneo (`Ctrl + K` o `/`) y menú móvil a pantalla completa. |
 | Estado de apertura | «Abierto ahora / Cerrado · abre mañana a las 9:00», calculado con el horario publicado y la hora de Santiago. |
-| Colecciones | Las 8 categorías vistas en las publicaciones del local, en una grilla editorial asimétrica. |
+| Franja | Línea en movimiento continuo con lo que el local vende y repara (se detiene al pasar el cursor). |
+| Categorías | Las 8 categorías vistas en las publicaciones del local, en círculos sobre esmalte; al pasar el cursor se dibuja un anillo de latón. |
+| Para regalar | Banner dividido con tres momentos (compromiso, amantes de las mascotas, un reloj para siempre) que filtran el catálogo. |
 | Catálogo | Filtros por categoría y material, buscador, ficha con galería, zoom, consulta por WhatsApp con mensaje preparado, relacionados y enlace directo a cada pieza (`#pieza-…`). Siempre «Consultar precio». |
 | Relojería | Recorrido horizontal fijado con ScrollTrigger (escritorio) y paneles verticales (móvil): cambio de pila, correas, mantención y reparación. |
 | Cotizador | Asistente de 5 pasos con botones grandes. Arma el mensaje y abre WhatsApp solo cuando la persona toca el botón. No pide datos obligatorios ni guarda nada. |

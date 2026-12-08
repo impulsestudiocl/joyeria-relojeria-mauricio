@@ -190,6 +190,11 @@
                 <linearGradient id="g-hand-a" x1="0" y1="0" x2="1" y2="0">
                   <stop offset="0" stop-color="#f6e3b0"/><stop offset=".5" stop-color="#e2c27c"/><stop offset=".5" stop-color="#8e6a2c"/><stop offset="1" stop-color="#b8934a"/>
                 </linearGradient>
+                <linearGradient id="g-glint" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+                  <stop offset=".5" stop-color="#fffbe9" stop-opacity=".85"/>
+                  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+                </linearGradient>
                 <radialGradient id="g-glass" cx="30%" cy="18%" r="70%">
                   <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
                   <stop offset=".45" stop-color="#fff" stop-opacity=".04"/>
@@ -259,6 +264,13 @@
                 <path d="M118 210 A 200 200 0 0 1 300 92" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2.5" stroke-linecap="round"/>
               </g>
               <circle cx="300" cy="300" r="236.5" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="3"/>
+              <!-- Destello que recorre el bisel -->
+              <circle class="clock__glint" cx="300" cy="300" r="269" fill="none" stroke="url(#g-glint)" stroke-width="13" stroke-linecap="round" stroke-dasharray="120 1570" data-glint/>
+            </svg>
+            <svg class="clock__orbit" viewBox="0 0 680 680" aria-hidden="true">
+              <circle cx="340" cy="340" r="330" fill="none" stroke="#B8934A" stroke-opacity=".28" stroke-width=".8"/>
+              <circle cx="340" cy="340" r="318" fill="none" stroke="#B8934A" stroke-opacity=".16" stroke-width=".6" stroke-dasharray="1 9.4"/>
+              <g data-orbit><circle cx="340" cy="10" r="3.2" fill="#d9bd85"/><circle cx="340" cy="10" r="9" fill="#d9bd85" opacity=".18"/></g>
             </svg>
             <span class="clock__crown" aria-hidden="true"></span>
           </div>
@@ -269,6 +281,7 @@
         </figure>
       </div>
 
+      <a class="hero__cue" href="#joyeria" aria-label="Bajar a las colecciones"><span></span></a>
       <div class="hero__bar">
         <a class="hero__bar-item" href="#contacto">
           <span class="hero__bar-label">Visítanos</span>
@@ -286,20 +299,41 @@
     </section>
 
     <!-- LO QUE HAY EN EL LOCAL (verificado en publicaciones) -->
-    <section class="ledger" aria-label="Lo que encontrarás en el local">
-      <ul class="ledger__list">
+    <section class="marquee" aria-label="Lo que encontrarás en el local">
+      <ul class="marquee__list" data-marquee>
         <li>Oro 18K</li><li>Plata 925</li><li>Plata rodinada con circones</li><li>Relojes Casio, Q&amp;Q y C&amp;O</li><li>Relojes murales</li><li>Cambio de pila</li><li>Cambio y ajuste de correas</li><li>Mantención y reparación</li>
       </ul>
     </section>
 
-    <!-- COLECCIONES -->
-    <section class="collections section" id="joyeria" aria-labelledby="col-title">
-      <div class="section__head">
-        <p class="eyebrow">Colecciones</p>
-        <h2 id="col-title" class="h2" data-split>Piezas para regalar,<br><em>celebrar</em> o quedarse.</h2>
-        <p class="section__lead" data-reveal>Las categorías que el local muestra en sus publicaciones. Elige una y te llevamos a las piezas.</p>
+    <!-- CATEGORÍAS -->
+    <section class="cats section" id="joyeria" aria-labelledby="cats-title">
+      <div class="section__head section__head--center">
+        <p class="eyebrow eyebrow--center">Colecciones</p>
+        <h2 id="cats-title" class="h2" data-split>Elige por categoría</h2>
       </div>
-      <ul class="collections__grid" data-collections></ul>
+      <ul class="cats__rail" data-cats></ul>
+    </section>
+
+    <!-- MOMENTOS PARA REGALAR -->
+    <section class="gifts" aria-labelledby="gifts-title">
+      <div class="gifts__feature">
+        <figure class="gifts__media" data-parallax>
+          <div class="gifts__frame img-reveal">
+            <img src="assets/images/productos/ring-pave-b-800.webp" srcset="assets/images/productos/ring-pave-b-480.webp 480w, assets/images/productos/ring-pave-b-800.webp 800w" sizes="(min-width: 980px) 46vw, 100vw" width="800" height="1000" alt="Anillos de oro ilustrativos sobre fondo verde esmalte" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Imagen ilustrativa</figcaption>
+        </figure>
+        <div class="gifts__copy">
+          <p class="eyebrow">Para regalar</p>
+          <h2 id="gifts-title" class="h2" data-split>Una pieza para<br>cada <em>momento</em>.</h2>
+          <p class="section__lead" data-reveal>Oro 18K, plata y relojes para decir «sí, quiero», celebrar un cumpleaños o simplemente darse un gusto.</p>
+          <ul class="moments" data-moments>
+            <li data-reveal><a href="#catalogo" data-filter-tag="compromiso"><span class="moments__img"><img src="assets/images/productos/ring-solitaire-a-480.webp" alt="" width="480" height="600" loading="lazy"></span><span class="moments__txt"><span class="moments__t">Compromiso</span><span class="moments__s">Anillos en plata rodinada, todas las tallas</span></span></a></li>
+            <li data-reveal><a href="#catalogo" data-filter-tag="mascotas"><span class="moments__img"><img src="assets/images/productos/bracelet-a-480.webp" alt="" width="480" height="600" loading="lazy"></span><span class="moments__txt"><span class="moments__t">Amantes de las mascotas</span><span class="moments__s">Dijes de perritos y gatitos con circones</span></span></a></li>
+            <li data-reveal><a href="#catalogo" data-filter-cat="relojes"><span class="moments__img"><img src="assets/images/productos/watch-lady-a-480.webp" alt="" width="480" height="600" loading="lazy"></span><span class="moments__txt"><span class="moments__t">Un reloj para siempre</span><span class="moments__s">Casio, Q&amp;Q y C&amp;O</span></span></a></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- CATÁLOGO -->
@@ -604,6 +638,7 @@
         <span>Av. Pedro de Valdivia 3403, Ñuñoa</span>
       </div>
     </div>
+    <p class="footer__mark" aria-hidden="true" data-footer-mark>Mauricio</p>
     <p class="footer__legal">Propuesta de demostración preparada por Impulse Studio para Joyería &amp; Relojería Mauricio. Las imágenes de productos y relojería son renders ilustrativos, no piezas del local. Marcas mencionadas pertenecen a sus dueños.</p>
   </footer>
 

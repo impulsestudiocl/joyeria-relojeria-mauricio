@@ -1,16 +1,16 @@
 {
   "base": "http://127.0.0.1:8100/",
-  "date": "2026-12-08T22:25:30.353Z",
+  "date": "2026-12-08T22:49:50.176Z",
   "viewports": [
     {
       "name": "1920x1080",
       "width": 1920,
       "height": 1080,
-      "loadMs": 329,
+      "loadMs": 328,
       "perf": {
-        "lcp": 212,
-        "domContentLoaded": 301,
-        "kb": 811
+        "lcp": 192,
+        "domContentLoaded": 284,
+        "kb": 773
       },
       "errors": [],
       "failed": [],
@@ -26,11 +26,11 @@
       "name": "1440x900",
       "width": 1440,
       "height": 900,
-      "loadMs": 228,
+      "loadMs": 356,
       "perf": {
-        "lcp": 136,
-        "domContentLoaded": 211,
-        "kb": 633
+        "lcp": 192,
+        "domContentLoaded": 299,
+        "kb": 685
       },
       "errors": [],
       "failed": [],
@@ -47,11 +47,11 @@
       "width": 768,
       "height": 1024,
       "touch": true,
-      "loadMs": 176,
+      "loadMs": 190,
       "perf": {
-        "lcp": 124,
-        "domContentLoaded": 168,
-        "kb": 504
+        "lcp": 156,
+        "domContentLoaded": 183,
+        "kb": 511
       },
       "errors": [],
       "failed": [],
@@ -69,11 +69,11 @@
       "height": 844,
       "touch": true,
       "mobile": true,
-      "loadMs": 242,
+      "loadMs": 205,
       "perf": {
-        "lcp": 132,
-        "domContentLoaded": 214,
-        "kb": 538
+        "lcp": 124,
+        "domContentLoaded": 186,
+        "kb": 521
       },
       "errors": [],
       "failed": [],
@@ -94,11 +94,11 @@
       "height": 800,
       "touch": true,
       "mobile": true,
-      "loadMs": 169,
+      "loadMs": 162,
       "perf": {
-        "lcp": 104,
-        "domContentLoaded": 151,
-        "kb": 525
+        "lcp": 120,
+        "domContentLoaded": 158,
+        "kb": 521
       },
       "errors": [],
       "failed": [],
@@ -117,10 +117,10 @@
   "functional": {
     "1440x900": {
       "reloj": {
-        "santiago": "19:26",
-        "digital": "19:26",
-        "errorMinutero": 1.98,
-        "errorHorario": 0.16,
+        "santiago": "19:50",
+        "digital": "19:50",
+        "errorMinutero": 4.02,
+        "errorHorario": 0.34,
         "ok": true,
         "tiempoReal": true
       },
@@ -155,10 +155,10 @@
     },
     "390x844": {
       "reloj": {
-        "santiago": "19:26",
-        "digital": "19:26",
-        "errorMinutero": 3.56,
-        "errorHorario": 0.3,
+        "santiago": "19:50",
+        "digital": "19:50",
+        "errorMinutero": 5.46,
+        "errorHorario": 0.46,
         "ok": true,
         "tiempoReal": true
       },
@@ -194,7 +194,7 @@
   },
   "links": {
     "anclasRotas": [],
-    "recursosLocalesRevisados": 38,
+    "recursosLocalesRevisados": 46,
     "recursosRotos": [],
     "externos": [
       "https://wa.me/56987136891?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quer%C3%ADa%20hacer%20una%20consulta.",

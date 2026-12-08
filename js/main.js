@@ -4,7 +4,7 @@ import { initCatalog } from './modules/catalog.js';
 import { initQuote } from './modules/quote.js';
 import { initSearch } from './modules/search.js';
 import { initMotion } from './modules/motion.js';
-import { initHeader, initMobileMenu, initHours, initMap, initWhatsAppLinks } from './modules/ui.js';
+import { initHeader, initMobileMenu, initHours, initMap, initWhatsAppLinks, initMarquee } from './modules/ui.js';
 
 const safe = (name, fn) => {
   try { return fn(); } catch (err) { console.error(`[Mauricio] Error en ${name}:`, err); return undefined; }
@@ -17,6 +17,7 @@ function boot() {
   safe('menú móvil', initMobileMenu);
   safe('horario', initHours);
   safe('mapa', initMap);
+  safe('franja', initMarquee);
   const catalog = safe('catálogo', initCatalog);
   safe('cotizador', initQuote);
   safe('buscador', () => initSearch(catalog));

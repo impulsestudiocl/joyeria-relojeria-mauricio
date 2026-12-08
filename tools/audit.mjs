@@ -61,7 +61,7 @@ for (const vp of VIEWPORTS) {
       const r = el.getBoundingClientRect();
       if (r.width && (r.right > w + 1 || r.left < -1)) {
         // Ignorar elementos dentro de contenedores con desplazamiento intencional o transformados por GSAP
-        if (el.closest('.chips, .rail, [data-atelier], .ledger, .mega, .mobile-menu, dialog, .search, .clock')) return;
+        if (el.closest('.chips, .rail, [data-atelier], .marquee, .cats__rail, .mega, .mobile-menu, dialog, .search, .clock, .hero__clock')) return;
         const cs = getComputedStyle(el);
         if (cs.position === 'fixed') return;
         bad.push(`${el.tagName.toLowerCase()}.${[...el.classList].join('.')} → ${Math.round(r.left)}..${Math.round(r.right)}`);

@@ -42,6 +42,22 @@ export function initCatalog() {
       </li>`).join('');
   }
 
+  // ---------- Carrusel circular de categorías ----------
+  const cats = document.querySelector('[data-cats]');
+  if (cats) {
+    cats.innerHTML = categorias.map((c) => `
+      <li class="cat">
+        <a href="#catalogo" data-filter-cat="${c.id}">
+          <span class="cat__disc">
+            <svg class="cat__ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.5"/></svg>
+            <img src="assets/images/categorias/${c.imagen}-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+          </span>
+          <span class="cat__name">${esc(c.nombre)}</span>
+          ${c.verificado ? '' : '<span class="cat__flag">por confirmar</span>'}
+        </a>
+      </li>`).join('');
+  }
+
   // ---------- Menús desplegables y menú móvil ----------
   document.querySelectorAll('[data-mega-grid]').forEach((ul) => {
     const g = ul.dataset.megaGrid;
@@ -49,7 +65,7 @@ export function initCatalog() {
       <li><a class="mega__card" href="#catalogo" data-filter-cat="${c.id}"><figure><img src="${IMG(c.imagen, 'a', 480)}" alt="" width="480" height="600" loading="lazy" decoding="async"></figure><span>${esc(c.nombre)}</span></a></li>`).join('');
   });
   const mc = document.querySelector('[data-mobile-cats]');
-  if (mc) mc.innerHTML = categorias.map((c) => `<li><a href="#catalogo" data-filter-cat="${c.id}"><img src="${IMG(c.imagen, 'a', 480)}" alt="" width="480" height="600" loading="lazy">${esc(c.nombre)}</a></li>`).join('');
+  if (mc) mc.innerHTML = categorias.map((c) => `<li><a href="#catalogo" data-filter-cat="${c.id}"><img src="assets/images/categorias/${c.imagen}-480.webp" alt="" width="480" height="480" loading="lazy">${esc(c.nombre)}</a></li>`).join('');
 
   // ---------- Herramientas ----------
   const chips = document.querySelector('[data-cat-chips]');
@@ -58,7 +74,7 @@ export function initCatalog() {
   const grid = document.querySelector('[data-cat-grid]');
   const countEl = document.querySelector('[data-cat-count]');
   const empty = document.querySelector('[data-cat-empty]');
-  const state = { cat: '', group: '', mat: '', q: '' };
+  const state = { cat: '', group: '', mat: '', q: '', tag: '' };
 
   chips.innerHTML = [`<button type="button" class="chip" data-chip="" aria-pressed="true">Todo</button>`,
     ...categorias.map((c) => `<button type="button" class="chip" data-chip="${c.id}" aria-pressed="false">${esc(c.nombre)}</button>`)].join('');
@@ -71,6 +87,7 @@ export function initCatalog() {
           <img src="${IMG(p.imagen, 'a', 480)}" srcset="${IMG(p.imagen, 'a', 480)} 480w, ${IMG(p.imagen, 'a', 800)} 800w" sizes="(min-width: 1180px) 22vw, (min-width: 980px) 30vw, 46vw" alt="${esc(p.nombre)} (imagen ilustrativa)" width="800" height="1000" loading="lazy" decoding="async">
           <img class="is-alt" src="${IMG(p.imagen, 'b', 480)}" alt="" width="480" height="600" loading="lazy" decoding="async">
           ${p.ilustrativo ? '<span class="tag tag--demo">Ilustrativo</span>' : ''}
+          <span class="p-card__quick" aria-hidden="true">Ver pieza</span>
         </span>
         <span class="p-card__body">
           <span class="p-card__mat">${esc(catById[p.categoria]?.nombre || '')} · ${esc(p.material)}</span>
@@ -92,12 +109,13 @@ export function initCatalog() {
       const ok = (!state.cat || p.categoria === state.cat)
         && (!state.group || catById[p.categoria]?.grupo === state.group)
         && (!state.mat || p.material === state.mat)
+        && (!state.tag || (p.etiquetas || []).includes(state.tag))
         && terms.every((t) => haystack[p.id].includes(t));
       card.classList.toggle('is-hidden', !ok);
       if (ok) n++;
     });
-    chips.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.chip === state.cat && !state.group || (!state.cat && !state.group && c.dataset.chip === ''))));
-    const scope = state.group ? (state.group === 'joyeria' ? 'Joyería' : 'Relojes') : (state.cat ? catById[state.cat].nombre : 'Todo el catálogo');
+    chips.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.chip === state.cat && !state.group && !state.tag || (!state.cat && !state.group && !state.tag && c.dataset.chip === ''))));
+    const scope = state.tag ? `Para regalar · ${state.tag}` : state.group ? (state.group === 'joyeria' ? 'Joyería' : 'Relojes') : (state.cat ? catById[state.cat].nombre : 'Todo el catálogo');
     countEl.textContent = `${scope} · ${n} ${n === 1 ? 'pieza' : 'piezas'} de demostración`;
     empty.hidden = n > 0;
   }
@@ -113,7 +131,7 @@ export function initCatalog() {
 
   chips.addEventListener('click', (e) => {
     const b = e.target.closest('[data-chip]'); if (!b) return;
-    update(() => { state.cat = b.dataset.chip; state.group = ''; });
+    update(() => { state.cat = b.dataset.chip; state.group = ''; state.tag = ''; });
   });
   sel.addEventListener('change', () => update(() => { state.mat = sel.value; }));
   let t;
@@ -121,10 +139,12 @@ export function initCatalog() {
 
   // Enlaces externos que filtran (colecciones, mega menú, menú móvil)
   document.addEventListener('click', (e) => {
-    const a = e.target.closest('[data-filter-cat], [data-filter]');
+    const a = e.target.closest('[data-filter-cat], [data-filter], [data-filter-tag]');
     if (!a) return;
     update(() => {
-      if (a.dataset.filterCat) { state.cat = a.dataset.filterCat; state.group = ''; }
+      state.tag = '';
+      if (a.dataset.filterTag) { state.tag = a.dataset.filterTag; state.cat = ''; state.group = ''; }
+      else if (a.dataset.filterCat) { state.cat = a.dataset.filterCat; state.group = ''; }
       else { state.group = a.dataset.filter; state.cat = ''; }
       state.q = ''; search.value = '';
     });
